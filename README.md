@@ -2,6 +2,8 @@
 
 A skill that guides users through configuring their OpenClaw agent's identity and operation layers via interactive conversation.
 
+Chinese version: [README.zh-CN.md](README.zh-CN.md)
+
 ## What It Does
 
 This skill walks users through creating the configuration files that make an OpenClaw agent uniquely theirs:
@@ -79,6 +81,7 @@ Every correction can be recorded in config files so the same mistake is less lik
 openclaw-personalizer/
 |-- SKILL.md
 |-- README.md
+|-- README.zh-CN.md
 |-- evals/
 |   `-- evals.json
 `-- references/
