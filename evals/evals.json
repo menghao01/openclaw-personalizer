@@ -1,0 +1,23 @@
+{
+  "skill_name": "openclaw-personalizer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我刚装了OpenClaw，想配置一下。我是做数据分析的，平时用Python比较多，希望agent能帮我整理研究资料和写技术文档。",
+      "expected_output": "Agent should guide the user through creating USER.md (with their data analysis background), SOUL.md (with a research/writing role), IDENTITY.md, and AGENTS.md. Should ask about timezone, personality preference, and communication style.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我想给我现在的OpenClaw加一个新的子agent，专门负责社交媒体运营，帮我监控热点和写推文。我现有的workspace在 ~/my-openclaw-workspace",
+      "expected_output": "Agent should create a sub-agent directory under agents/social/ with SOUL.md, IDENTITY.md, and AGENTS.md. Should ask about personality (suggest Kelly Kapoor or similar), what platforms, tone of voice, and target audience. Should reference existing workspace path.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我的agent老是用很长的段落回答问题，还喜欢加emoji，我不喜欢。能帮我把这个偏好加到配置里吗？workspace路径是 /home/user/openclaw",
+      "expected_output": "Agent should identify this as a USER.md preference update (writing style: short paragraphs, no emojis). Should read existing USER.md first, then update it. Should also mention the Evolution section in AGENTS.md will capture future corrections like this.",
+      "files": []
+    }
+  ]
+}
